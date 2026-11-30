@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emmeryck Verriere · CV interactif</title>
-  <meta name="description" content="CV interactif d’Emmeryck Verriere, créateur numérique autodidacte (développement web, IA, montage vidéo), qui souhaite devenir freelance en création web.">
+  <meta name="description" content="CV interactif d’Emmeryck Verriere, créateur numérique autodidacte (développement web, IA, montage vidéo), créateur de sites web avec l’IA.">
   <meta name="author" content="Emmeryck Verriere">
   <meta name="theme-color" content="#007f9d">
   <meta property="og:type" content="profile">
@@ -412,7 +412,7 @@
     }
 
     /* ---------- Impression / PDF ---------- */
-    @page { size: A4; margin: 12mm; }
+    @page { size: A4; margin: 10mm; }
     @media print {
       body { background: #fff !important; font-size: 11pt; }
       .digital-rain, .main-nav, .skip-link, .toast, .hero-actions, .side-links,
@@ -461,6 +461,9 @@
       .contact-list, .strengths { gap: 7px; }
       .exp-detail li { font-size: 8.5pt; padding: 2px 7px; }
       a { text-decoration: none; }
+      .timeline-item + .timeline-item { margin-top: 7px; }
+      .section-card { padding: 11px 16px; }
+      .content-sections { gap: 9px; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
@@ -612,10 +615,6 @@
         <section id="profil" class="section-card surface reveal d1" aria-labelledby="profile-heading">
           <h2 id="profile-heading" class="section-kicker">À propos</h2>
           <p class="profile-text">Passionné par l’informatique et les technologies numériques, je développe en autodidacte des montages vidéo, des sites web et des applications à l’aide d’outils de développement web et de l’intelligence artificielle (vibe coding). Créatif, polyvalent et autonome, je souhaite mettre mes compétences en pratique et développer mon expérience professionnelle.</p>
-          <div class="objective">
-            <p class="objective-label">OBJECTIF // FREELANCE</p>
-            <p class="objective-text">Devenir freelance en création web et développement assisté par IA, en m’appuyant sur mes expériences professionnelles et mon parcours d’autodidacte.</p>
-          </div>
         </section>
 
         <section id="competences" class="section-card surface reveal d2" aria-labelledby="skills-heading">
@@ -696,6 +695,16 @@
             <button type="button" id="expand-all" class="tool-btn" aria-pressed="false">Tout déplier</button>
           </div>
           <ol class="timeline experience-list">
+            <li class="timeline-item">
+              <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-micro">
+                <span>
+                  <span class="item-head"><span class="item-title">Créateur de sites web, micro-entrepreneur</span><span class="item-date">depuis nov. 2026</span></span>
+                  <span class="item-org" style="display:block">Remkov Studio<span class="sep">·</span><span class="item-place">Saint-Méen-le-Grand</span></span>
+                </span>
+                <span class="exp-chevron" aria-hidden="true"><svg class="icon sm"><use href="#i-chevron"/></svg></span>
+              </button>
+              <div class="exp-detail" id="exp-micro"><div><ul><li>Création de sites vitrines pour commerces et artisans</li><li>Prospection locale et maquettes sur mesure</li><li>Sites HTML, CSS et JavaScript créés avec l’IA (vibe coding)</li></ul></div></div>
+            </li>
             <li class="timeline-item is-open">
               <button type="button" class="exp-toggle" aria-expanded="true" aria-controls="exp-0">
                 <span>
@@ -752,6 +761,10 @@
         <section id="formations" class="section-card surface reveal d3" aria-labelledby="education-heading">
           <h2 id="education-heading" class="section-kicker">Diplômes et formations</h2>
           <ol class="timeline">
+            <li class="timeline-item">
+              <div class="item-head"><h3 class="item-title">Accompagnement à la qualification</h3><span class="item-date">nov. 2026 – mai 2027</span></div>
+              <p class="item-org">CLPS L’Enjeu Compétences<span class="sep">·</span><span class="item-place">Rennes</span></p>
+            </li>
             <li class="timeline-item">
               <div class="item-head"><h3 class="item-title">Prépa Avenir No-Code / Low-Code</h3><span class="item-date">depuis 2026</span></div>
               <p class="item-org">CLPS<span class="sep">·</span><span class="item-place">Rennes</span></p>
